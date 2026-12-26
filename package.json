@@ -1,0 +1,23 @@
+{
+  "name": "water-endurance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests"
+  },
+  "dependencies": {
+    "three": "0.174.0",
+    "@fontsource/lilita-one": "^5.1.1",
+    "@fontsource/montserrat": "^5.1.1"
+  },
+  "devDependencies": {
+    "vite": "5.4.21",
+    "playwright-core": "1.51.1"
+  }
+}
+
+

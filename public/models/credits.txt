@@ -1,0 +1,10 @@
+Speedboat from Tevy, version 1 (LOD1)
+https://tevy.dev/models/speedboat
+https://tevy.dev/models/speedboat/v1/lod1.glb
+
+The original model is dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+For Water Endurance, the model was fitted with racing decks, stern vents,
+a tinted windshield and orange and white paint. Colors were baked into
+the vertices and the parts combined for rendering in one draw call.

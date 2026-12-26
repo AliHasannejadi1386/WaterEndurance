@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0a223d">
+  <title>Water Endurance</title>
+  <link rel="icon" type="image/svg+xml" href="./art/icon.svg">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body data-state="menu" class="loading">
+<svg width="0" height="0" class="symbols" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#fffba6"/><stop offset=".35" stop-color="#ffdf30"/><stop offset="1" stop-color="#ff9e13"/></linearGradient>
+    <linearGradient id="white" x2="0%" y2="100%"><stop offset=".4" stop-color="white"/><stop offset="1" stop-color="#aaebff"/></linearGradient>
+    <symbol id="playIcon" viewBox="0 0 32 32"><path d="M5 5Q5 0 10 2L29 13Q33 16 29 19L10 30Q5 32 5 27Z"/></symbol>
+    <symbol id="pauseIcon" viewBox="0 0 32 32"><rect x="5" y="3" rx="3" width="8" height="26"/><rect x="19" y="3" rx="3" width="8" height="26"/></symbol>
+    <symbol id="muteIcon" viewBox="0 0 32 32"><path d="M3 10H8L15 4Q18 2 18 5V27Q18 30 15 28L8 22H3Q1 22 1 20V12Q1 10 3 10"/><path d="M22 12L30 20M30 12L22 20" fill="none" stroke="white" stroke-width="3.3" stroke-linecap="round"/></symbol>
+    <symbol id="audioIcon" viewBox="0 0 32 32"><path d="M3 10H8L15 4Q18 2 18 5V27Q18 30 15 28L8 22H3Q1 22 1 20V12Q1 10 3 10"/><path d="M22 11Q26.5 16 22 21M26 6Q35 16 26 26" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="expandIcon" viewBox="0 0 32 32"><path d="M4 13V5H12M20 5H28V13M28 19V27H20M12 27H4V19" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="reduceIcon" viewBox="0 0 32 32"><path d="M12 5V13H4M28 13H20V5M20 27V19H28M4 19H12V27" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="cup" viewBox="0 0 40 40"><path fill="none" stroke="#ffbb1d" stroke-width="3.6" d="M11 8H3Q4 21 15 19M29 8H37Q36 21 25 19"/><path fill="url(#gold)" d="M9 4Q9 2 11 2H29Q31 2 31 4Q31 22 23 24V28L29 32V35H11V32L17 28V24Q9 22 9 4"/><path fill="#fa8a06" d="M20 6L22 10 27 11 23.5 14 24 19 20 17 16 19 16.5 14 13 11 18 10"/><rect fill="#ffc82d" x="9" y="33" width="22" height="4" rx="2"/></symbol>
+    <symbol id="bolt" viewBox="0 0 32 32"><path d="M16 1H26L19 12H27L9 31L13 18H5Z"/></symbol>
+    <symbol id="homeIcon" viewBox="0 0 32 32"><path d="M2 14L14 3Q16 1 18 3L30 14Q32 17 27 17V27Q27 29 25 29H20V19H12V29H7Q5 29 5 27V17Q0 17 2 14"/></symbol>
+    <symbol id="star" viewBox="0 0 32 32"><path d="M16 0Q17 15 32 16Q17 17 16 32Q15 17 0 16Q15 15 16 0"/></symbol>
+    <symbol id="waveIcon" viewBox="0 0 32 32"><path d="M2 14Q7 8 12 14T22 14T30 14M2 22Q7 16 12 22T22 22T30 22" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round"/><circle cx="24" cy="7" r="3" fill="#ffdf41"/></symbol>
+    <symbol id="slidersIcon" viewBox="0 0 32 32"><path d="M4 9H28M4 16H28M4 23H28" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="11" cy="9" r="3.4" fill="white"/><circle cx="21" cy="16" r="3.4" fill="white"/><circle cx="13" cy="23" r="3.4" fill="white"/></symbol>
+  </defs>
+</svg>
+<div id="space"><div id="orb"><canvas id="ocean" aria-label="Speedboat racing around an ocean planet"></canvas></div></div>
+<div id="helm"></div>
+<main id="start">
+  <h1 aria-label="Water Endurance">
+    <svg viewBox="0 0 595 315" aria-hidden="true" class="logo">
+      <g transform="translate(9 26) rotate(-6 266 130) skewX(-14)">
+        <g fill="#36dfff" stroke="#092554" stroke-width="9" stroke-linejoin="round" paint-order="stroke">
+          <path d="M50 24H198L177 96L44 88 122 73 4 57 113 49Z"/>
+          <path d="M61 145H190L141 220 62 208 127 195 12 175 102 171Z"/>
+          <path d="M417 117L598 98 539 156 419 172Z"/>
+          <path d="M119 221Q330 270 574 213Q414 300 119 221Z"/>
+        </g>
+        <g id="words" text-anchor="middle" stroke-linejoin="round" paint-order="stroke" font-family="Lilita One">
+          <g id="letters">
+            <text x="318" y="118" font-size="166" textLength="452" lengthAdjust="spacingAndGlyphs">WATER</text>
+            <text x="328" y="234" font-size="118" textLength="530" lengthAdjust="spacingAndGlyphs">ENDURANCE</text>
+          </g>
+          <use href="#letters" transform="translate(1 15)" stroke="#071a3e" stroke-width="25"/>
+          <use href="#letters" stroke="#0a2351" stroke-width="25"/>
+          <use href="#letters" stroke="#114283" stroke-width="12"/>
+          <text x="318" y="126" font-size="166" stroke="#032760" stroke-width="10" textLength="452" lengthAdjust="spacingAndGlyphs" fill="#1e9be8">WATER</text>
+          <text x="318" y="118" font-size="166" textLength="452" lengthAdjust="spacingAndGlyphs" fill="url(#white)">WATER</text>
+          <text x="328" y="242" font-size="118" stroke="#032760" stroke-width="11" textLength="530" lengthAdjust="spacingAndGlyphs" fill="#f0640a">ENDURANCE</text>
+          <text x="328" y="234" font-size="118" textLength="530" lengthAdjust="spacingAndGlyphs" fill="url(#gold)">ENDURANCE</text>
+        </g>
+      </g>
+      <use href="#star" x="523" y="-10" width="40" height="40"/>
+      <use href="#star" x="49" y="246" width="31" height="31"/>
+      <use href="#star" x="112" y="35" width="23" height="23"/>
+    </svg>
+  </h1>
+  <button class="big blue" id="play" disabled><svg><use href="#playIcon"/></svg><span>PLAY</span></button>
+  <div class="record"><svg><use href="#cup"/></svg>BEST <strong class="best">0.000</strong> KM</div>
+  <div id="menuWater">
+    <div class="menu-water-head">
+      <span class="water-label"><svg><use href="#waveIcon"/></svg><strong id="activeModeName">Ocean Daylight</strong></span>
+      <button type="button" class="pill-btn cyan" id="openWater"><svg><use href="#slidersIcon"/></svg><span>SETTINGS</span></button>
+    </div>
+    <div id="modeBar" role="group" aria-label="Water modes"></div>
+  </div>
+</main>
+<aside id="waterPanel" aria-label="Water Studio Settings" aria-hidden="true">
+  <header class="drawer-head">
+    <div class="drawer-title">
+      <svg><use href="#waveIcon"/></svg>
+      <div>
+        <h3>WATER STUDIO</h3>
+        <small>Live Ocean Physics & Optics</small>
+      </div>
+    </div>
+    <div class="drawer-actions">
+      <button type="button" class="mini-btn" id="randomWater" title="Randomize ocean">Dice</button>
+      <button type="button" class="mini-btn" id="resetWater" title="Reset mode defaults">Reset</button>
+      <button type="button" class="mini-btn close-btn" id="closeWater" aria-label="Close water settings">✕</button>
+    </div>
+  </header>
+  <div id="waterTabs" role="tablist"></div>
+  <div id="waterBody" class="drawer-body"></div>
+</aside>
+<footer id="hints">
+  <div class="keyboard"><kbd>A</kbd><kbd>D</kbd> Steer <i></i><kbd>W</kbd> Boost</div>
+  <div class="mouse"><svg viewBox="0 0 24 32"><rect x="2" y="2" width="20" height="28" rx="10" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="10" y="6" width="4" height="8" rx="2"/></svg>Drag to steer <i></i> Hold right click to boost</div>
+  <div class="touch">Drag to steer <i></i> Hold <svg><use href="#bolt"/></svg> to boost</div>
+</footer>
+<nav>
+  <button class="round cyan" id="waterBtn" aria-label="Water settings" title="Water Studio"><svg><use href="#waveIcon"/></svg></button>
+  <button class="round blue" id="sound" aria-label="Mute"><svg><use href="#audioIcon"/></svg></button>
+  <button class="round blue" id="screen" aria-label="Fullscreen"><svg><use href="#expandIcon"/></svg></button>
+  <button class="round blue" id="pause" aria-label="Pause"><svg><use href="#pauseIcon"/></svg></button>
+</nav>
+<div id="hud">
+  <div class="distance"><b id="score">0.000</b> KM</div>
+  <div class="speed"><svg><use href="#bolt"/></svg><span id="speed">65</span> KM/H</div>
+</div>
+<button id="gas" class="round yellow" aria-label="Boost"><svg><use href="#bolt"/></svg></button>
+<div id="veil">
+  <section id="results" role="dialog" aria-labelledby="heading">
+    <h2 id="heading">PAUSED</h2>
+    <div><b id="finalScore">0.000</b> KM</div>
+    <div class="record"><svg><use href="#cup"/></svg><span id="bestLabel">BEST</span><strong class="best">0.000</strong> KM</div>
+    <div class="actions">
+      <button class="round yellow" id="home" aria-label="Main menu"><svg><use href="#homeIcon"/></svg></button>
+      <button class="round cyan" id="pauseWater" aria-label="Water settings" title="Water Studio"><svg><use href="#waveIcon"/></svg></button>
+      <button class="big blue" id="continue">RESUME</button>
+    </div>
+  </section>
+</div>
+<div id="rotate"><svg viewBox="0 0 60 60"><rect x="3" y="16" width="54" height="28" rx="5" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="50" cy="30" r="2"/></svg>Rotate to landscape</div>
+<div id="error" hidden>Couldn’t load the ocean. Enable WebGL 2 and refresh the page.</div>
+<script type="module" src="./src/main.js"></script>
+</body></html>

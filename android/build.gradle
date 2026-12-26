@@ -1,0 +1,27 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.10.0'
+    }
+}
+
+allprojects {
+    repositories {
+        // Optional offline AndroidX repository path via -PlocalAndroidXCache=<dir>
+        def localCachePath = project.findProperty('localAndroidXCache')
+        if (gradle.startParameter.offline && localCachePath) {
+            def localAndroidX = new File(localCachePath.toString())
+            if (localAndroidX.isDirectory()) {
+                maven {
+                    url = localAndroidX.toURI()
+                    content { includeGroupByRegex 'androidx[.].*' }
+                }
+            }
+        }
+        google()
+        mavenCentral()
+    }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.tmp/
+temp-boat/
+.signing/
+apk/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+/*.apk
+/*.mp4
+/*.gif
+/*.jpg
+/*.jpeg
+/Curve Runner.html
+/Water Endurance.html
